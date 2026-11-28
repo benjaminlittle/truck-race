@@ -2,4 +2,4 @@
 
 Play: https://benjaminlittle.github.io/truck-race/ (Safari on iPhone/iPad: Share, then Add to Home Screen)
 
-Built files only. Version 0.3.104 (built 2026-11-28 06:40).
+Built files only. Version 0.3.105 (built 2026-11-28 13:09).
